@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>SKey</name>
+  <description>Context-sensitive popup menu like SolidWorks' S-Key.</description>
+  <version>0.1.0</version>
+  <date>2026-06-19</date>
+  <maintainer>Antigravity</maintainer>
+  <license>LGPL-2.0-or-later</license>
+  <url type="repository" branch="master">https://github.com/example/FreeCAD-SKey</url>
+  <url type="bugtracker">https://github.com/example/FreeCAD-SKey/issues</url>
+
+  <content>
+    <workbench>
+      <name>S-Key Shortcut</name>
+      <subdirectory>./</subdirectory>
+    </workbench>
+  </content>
+</package>
