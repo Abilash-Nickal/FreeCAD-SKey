@@ -6,8 +6,8 @@
   <date>2026-06-19</date>
   <maintainer>Antigravity</maintainer>
   <license>LGPL-2.0-or-later</license>
-  <url type="repository" branch="master">https://github.com/example/FreeCAD-SKey</url>
-  <url type="bugtracker">https://github.com/example/FreeCAD-SKey/issues</url>
+  <url type="repository" branch="master">https://github.com/Abilash-Nickal/FreeCAD-SKey</url>
+  <url type="bugtracker">https://github.com/Abilash-Nickal/FreeCAD-SKey/issues</url>
 
   <content>
     <workbench>
